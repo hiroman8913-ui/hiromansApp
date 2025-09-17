@@ -1,0 +1,5 @@
+{
+  "name": "AI Shift Scheduler",
+  "description": "An application to automatically generate employee shift schedules for a selected month using AI. Add employees, select a month, and generate a balanced shift table.",
+  "requestFramePermissions": []
+}
